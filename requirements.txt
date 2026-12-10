@@ -1,0 +1,8 @@
+torch>=2.4
+transformers>=4.56
+trl>=0.23
+peft>=0.17
+datasets>=3.0
+accelerate>=1.0
+scikit-learn>=1.4
+bitsandbytes>=0.43; platform_system == "Linux"
